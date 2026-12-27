@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FestivityHub - Experiências inesquecíveis">
+    <meta name="author" content="Ahmed Al-Majmaie">
+    <title>FestivityHub - Página Inicial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header e Menu  -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FestivityHub</a>
+            
+            <nav>
+                <ul class="menu-desktop">
+                    <li><a href="index.html">Página Inicial</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="links.html">Links Úteis</a></li>
+                </ul>
+                
+                <button id="menuButton" onclick="toggleMobileMenu()">☰</button>
+            </nav>
+        </div>
+        
+        <!-- Menu tele -->
+        <nav class="menu-mobile" id="menuMobile">
+            <a href="index.html">Página Inicial</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="links.html">Links Úteis</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- introdução -->
+        <section id="introducao">
+            <h1>Bem-vindo à FestivityHub</h1>
+            <p>A FestivityHub é a sua porta de entrada para as melhores experiências culturais e de lazer. De concertos e festivais a workshops criativos, proporcionamos eventos únicos que ficam para sempre na memória. Explore connosco e faça parte da diversão!</p>
+            
+            <!-- slideshow e galeria -->
+            <div class="slideshow-container">
+                <div class="slide">
+                    <img src="imagens/slide1.jpg" alt="Festival ao ar livre">
+                </div>
+                <div class="slide">
+                    <img src="imagens/slide2.jpg" alt="Festa e Concerto">
+                </div>
+                <div class="slide">
+                    <img src="imagens/slide3.jpg" alt="Diversão com amigos">
+                </div>
+                <a class="prev" onclick="mudarSlide(-1)">&#10094;</a>
+                <a class="next" onclick="mudarSlide(1)">&#10095;</a>
+            </div>
+        </section>
+
+        <!-- Eventos em Destaque -->
+        <section id="destaques">
+            <h2>Eventos em Destaque</h2>
+            <div class="eventos-grid">
+                
+                <div class="evento-card">
+                    <img src="imagens/evento1.jpg" alt="Festival de Primavera">
+                    <div class="evento-info">
+                        <h3>Festival de Primavera</h3>
+                        <p class="evento-data">15 de abril | Parque Central</p>
+                        <p>Celebre a primavera com música ao vivo e sabores autênticos.</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/evento2.jpg" alt="Workshop de Cozinha Vegan">
+                    <div class="evento-info">
+                        <h3>Workshop de Cozinha Vegan</h3>
+                        <p class="evento-data">20 de maio | Espaço Gastronómico Centro</p>
+                        <p>Descubra receitas deliciosas e saudáveis com ingredientes locais.</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/evento3.jpg" alt="Concerto ao Pôr-do-Sol">
+                    <div class="evento-info">
+                        <h3>Concerto ao Pôr-do-Sol</h3>
+                        <p class="evento-data">10 de outubro | Praia dos Salgados</p>
+                        <p>Uma experiência musical à beira-mar com artistas locais.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sobre Nós -->
+        <section id="sobre">
+            <h2>Sobre Nós</h2>
+            <p>Fundada por entusiastas de eventos, a FestivityHub nasceu para conectar pessoas a momentos inesquecíveis. Inspirados pela cultura e pela diversidade, estamos empenhados em organizar e promover experiências autênticas e inclusivas.</p>
+        </section>
+
+        <!-- Contactos Rapidos -->
+        <section id="contactos-rapidos">
+            <h2>Contactos Rápidos</h2>
+            <p><strong>Telefone:</strong> +351 912 345 678</p>
+            <p><strong>Email:</strong> info@festivityhub.pt</p>
+        </section>
+    </main>
+
+    <!-- Rodape -->
+    <footer>
+        <p>&copy; 2026 FestivityHub - Ahmed Al-Majmaie.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

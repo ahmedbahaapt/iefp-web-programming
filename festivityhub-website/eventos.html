@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista de Eventos da FestivityHub">
+    <title>FestivityHub - Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FestivityHub</a>
+            <nav>
+                <ul class="menu-desktop">
+                    <li><a href="index.html">Página Inicial</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="links.html">Links Úteis</a></li>
+                </ul>
+                <button id="menuButton" onclick="toggleMobileMenu()">☰</button>
+            </nav>
+        </div>
+        <nav class="menu-mobile" id="menuMobile">
+            <a href="index.html">Página Inicial</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="links.html">Links Úteis</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro-eventos">
+            <h1>Os Nossos Eventos</h1>
+            <p>Navegue pelos nossos próximos eventos e encontre o que mais combina com o seu estilo! De concertos e festivais a workshops exclusivos, a FestivityHub tem algo para todos.</p>
+        </section>
+
+        <!-- Temporizador -->
+        <section class="temporizador-box">
+            <h2>Falta pouco para a Feira de Artesanato Local!</h2>
+            <div id="tempo-restante">A carregar o temporizador...</div>
+        </section>
+
+        <section id="lista-eventos">
+            <h2>Lista Completa de Eventos</h2>
+            
+            <div class="eventos-grid">
+                <div class="evento-card">
+                    <img src="imagens/evento1.jpg" alt="Festival de Primavera">
+                    <div class="evento-info">
+                        <h3>1. Festival de Primavera</h3>
+                        <p class="evento-data">Data: 15 de abril<br>Local: Parque Central</p>
+                        <p>Um dia repleto de música, diversão e gastronomia. Participe nesta festa vibrante que celebra a energia da primavera.</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/evento2.jpg" alt="Cozinha Vegan">
+                    <div class="evento-info">
+                        <h3>2. Workshop de Cozinha Vegan</h3>
+                        <p class="evento-data">Data: 20 de maio<br>Local: Espaço Gastronómico Centro</p>
+                        <p>Aprenda a criar pratos veganos irresistíveis. Todos os ingredientes e materiais estão incluídos!</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/evento3.jpg" alt="Concerto Pôr do Sol">
+                    <div class="evento-info">
+                        <h3>3. Concerto ao Pôr-do-Sol</h3>
+                        <p class="evento-data">Data: 10 de outubro<br>Local: Praia dos Salgados</p>
+                        <p>Desfrute de um concerto acústico com as melhores paisagens da costa.</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/header-bg.jpg" alt="Cinema Independente">
+                    <div class="evento-info">
+                        <h3>4. Festival de Cinema Independente</h3>
+                        <p class="evento-data">Data: 5 de novembro<br>Local: CineArte Lisboa</p>
+                        <p>Uma celebração do cinema independente com filmes de artistas locais e internacionais.</p>
+                    </div>
+                </div>
+
+                <div class="evento-card">
+                    <img src="imagens/header-bg.jpg" alt="Artesanato Local">
+                    <div class="evento-info">
+                        <h3>5. Feira de Artesanato Local</h3>
+                        <p class="evento-data">Data: 12 de Dezembro<br>Local: Praça Central</p>
+                        <p>Compre artesanato local e conheça os artesãos por trás das criações únicas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FestivityHub - Ahmed Al-Majmaie.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

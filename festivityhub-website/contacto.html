@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contacto com a FestivityHub">
+    <title>FestivityHub - Contactos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FestivityHub</a>
+            <nav>
+                <ul class="menu-desktop">
+                    <li><a href="index.html">Página Inicial</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="links.html">Links Úteis</a></li>
+                </ul>
+                <button id="menuButton" onclick="toggleMobileMenu()">☰</button>
+            </nav>
+        </div>
+        <nav class="menu-mobile" id="menuMobile">
+            <a href="index.html">Página Inicial</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="links.html">Links Úteis</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Fale Connosco</h1>
+        <p>Preencha o formulário abaixo ou utilize os nossos contactos diretos.</p>
+        
+        <!-- Imagem de Contextualização -->
+        <img src="imagens/header-bg.jpg" alt="Contacte-nos" style="width:100%; height:150px; object-fit:cover; margin-bottom: 20px; border-radius: 8px;">
+
+        <div class="eventos-grid">
+            
+            <section style="flex: 1; min-width: 300px;">
+                <div class="form-contacto">
+                    <h2>Formulário de Contacto</h2>
+                    
+                    <div id="mensagemErro" class="mensagem-erro"></div>
+                    
+                    <form id="formContacto" onsubmit="validarFormulario(event)">
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" placeholder="Digite o seu nome completo">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="Introduza o seu email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto:</label>
+                            <input type="text" id="assunto" placeholder="Descreva o assunto">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" rows="5" placeholder="Escreva a sua mensagem"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </section>
+
+            <aside style="flex: 1; min-width: 300px;">
+                <h2>Informações de Contacto</h2>
+                <br>
+                <p><strong>Telefone:</strong> +351 912 345 678</p>
+                <p><strong>Email:</strong> info@festivityhub.pt</p>
+                <p><strong>Morada:</strong> Rua das Artes, 123, Lisboa, Portugal</p>
+            </aside>
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FestivityHub -Ahmed Al-Majmaie.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

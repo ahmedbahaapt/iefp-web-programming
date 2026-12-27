@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Alunos</title>
+</head>
+<body>
+
+<form id="form">
+  <label for="nome">Nome</label>
+  <input id="nome" name="nome" placeholder="Nome" maxlength="100" autocomplete="name" required>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" placeholder="Email" maxlength="150" autocomplete="email" required>
+  <button>Adicionar</button>
+</form>
+<p id="msg"></p>
+<ul id="lista"></ul>
+
+<script>
+// Se a aplicação for publicada num subdiretório, ajusta este caminho.
+const API = '/api/alunos.php';
+
+async function carregar() {
+    const resp = await fetch(API);
+    if (!resp.ok) throw new Error('Erro HTTP: ' + resp.status);
+    const lista = await resp.json();
+    if (!Array.isArray(lista)) throw new Error('Resposta inesperada da API.');
+    const ul = document.getElementById('lista');
+    ul.replaceChildren();
+    lista.forEach(a => {
+        const li = document.createElement('li');
+        li.textContent = a.nome + ' - ' + a.email; // seguro contra XSS
+        ul.appendChild(li);
+    });
+}
+
+document.getElementById('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const dados = Object.fromEntries(new FormData(e.target));
+    const msg = document.getElementById('msg');
+    try {
+        const resp = await fetch(API, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(dados)
+        });
+        const json = await resp.json();
+
+        if (!resp.ok) {
+            throw new Error(json.erro || 'O pedido falhou (HTTP ' + resp.status + ').');
+        }
+
+        msg.textContent = 'Aluno criado (id ' + json.id + ').';
+        e.target.reset();
+        await carregar();
+    } catch (erro) {
+        console.error('Erro na operação:', erro);
+        msg.textContent = erro instanceof TypeError
+            ? 'Não foi possível contactar o servidor. Verifica a ligação e o endereço.'
+            : (erro.message || 'Ocorreu um erro ao processar o pedido.');
+    }
+});
+
+async function iniciar() {
+    try {
+        await carregar();
+    } catch (erro) {
+        console.error('Erro ao carregar alunos:', erro);
+        document.getElementById('msg').textContent =
+            'Não foi possível carregar a lista. Verifica o servidor e a API.';
+    }
+}
+iniciar();
+</script>
+
+</body>
+</html>

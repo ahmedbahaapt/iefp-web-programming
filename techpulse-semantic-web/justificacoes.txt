@@ -1,0 +1,41 @@
+JUSTIFICAÇÃO DA ESCOLHA DOS ELEMENTOS SEMÂNTICOS (HTML5)
+Nome: Ahmed Al-Majmaie
+Data: 13/10/2026
+
+1. <header>: Utilizado no topo da página para agrupar a identidade principal do site (logótipo/título <h1> e descrição) e dentro de cada <article> para conter o título (<h3>) e os metadados de publicação da notícia.
+
+
+2. <nav>: Utilizado para envolver a lista de ligações de navegação principal do site, permitindo que tecnologias de apoio (leitores de ecrã) identifiquem rapidamente o menu.
+
+
+3. <main>: Utilizado uma única vez para delimitar o conteúdo central e exclusivo da página, separando-o do cabeçalho e do rodapé repetitivos.
+
+
+4. <section>: Utilizado para dividir o conteúdo principal em blocos temáticos distintos ("Destaques da Semana" e "Sobre a Nossa Redação e Infraestrutura"), cada um identificado pelo seu próprio cabeçalho <h2>.
+
+
+5. <article>: Utilizado para cada uma das três notícias em destaque, visto que cada notícia constitui uma composição independente e autónoma que faria sentido isoladamente (por exemplo, num leitor RSS).
+
+
+6. <aside>: Utilizado para agrupar conteúdos tangencialmente relacionados e secundários face ao conteúdo principal, nomeadamente ligações de leitura recomendada e a secção de Perguntas Frequentes (FAQ).
+
+
+7. <figure> e <figcaption>: Utilizados em conjunto para encapsular uma imagem ilustrativa da infraestrutura e associar-lhe semanticamente uma legenda descritiva (<figcaption>).
+
+
+8. <time>: Utilizado com o atributo "datetime" para representar datas em formato legível por máquinas (motores de busca e calendários), melhorando a indexação e acessibilidade.
+
+
+9. <mark>: Utilizado no corpo dos artigos e nas respostas das FAQ para destacar excertos e dados relevantes (como percentagens de eficiência energética) para o leitor.
+
+
+10. <details> e <summary>: Utilizados para construir um componente interativo nativo de Perguntas Frequentes (acordeão), permitindo ocultar ou revelar as respostas sem necessidade de JavaScript.
+
+
+11. <footer>: Utilizado na base do documento para conter informações de fecho da página, incluindo direitos de autor (copyright) e contactos.
+
+
+12. <address>: Utilizado dentro do <footer> para identificar semanticamente as informações de contacto oficiais (e-mail, telefone e morada física) da redação responsável pelo site.
+
+
+13. <table>, <caption>, <thead> e <tbody> (Extra): Utilizados para apresentar dados tabulares reais (a agenda de conferências tecnológicas) com cabeçalhos e título de tabela devidamente estruturados.
